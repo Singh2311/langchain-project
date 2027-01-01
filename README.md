@@ -1,60 +1,48 @@
-# LangChain AI Chatbot 🤖
+# LangChain Learning Journey 🚀
 
-A simple AI-powered chatbot built using **Python, LangChain, and OpenAI**. This project demonstrates how to integrate an LLM with LangChain using prompt templates and LCEL (LangChain Expression Language).
+Welcome to my hands-on LangChain learning repository!
 
-## 🚀 Features
+I am learning LangChain by building small, practical AI projects using Python and Large Language Models (LLMs).
 
-- AI-powered conversational responses.
-- Integration with OpenAI GPT models.
-- Reusable prompt templates using `ChatPromptTemplate`.
-- Chain execution using LangChain LCEL.
-- Interactive command-line interface.
-- Secure API key management using environment variables.
+Instead of focusing only on theory, this repository contains individual mini-projects to understand different LangChain concepts step by step.
 
 ## 🛠️ Tech Stack
 
-- **Python** – Programming language
-- **LangChain** – LLM application framework
-- **OpenAI** – Language model provider
-- **Python-dotenv** – Environment variable management
+- Python
+- LangChain
+- OpenAI
+- Prompt Engineering
+- Large Language Models (LLMs)
 
-## 📁 Project Structure
+## 📚 Projects
 
-```text
-langchain-chatbot/
-│
-├── main.py
-├── .env.example
-├── .gitignore
-├── README.md
-└── requirements.txt
-```
+| No. | Project | Concepts |
+|---|---|---|
+| 01 | Simple AI Chatbot | Chat Models, Prompts |
+| 02 | AI Text Summarizer | Prompt Templates, Output Parsers |
+| 03 | AI Blog Generator | Prompt Engineering |
+| 04 | PDF Question Answering | Document Loaders, RAG |
+| 05 | YouTube Summarizer | Document Processing |
+| 06 | AI Translator | Prompt Templates |
+| 07 | SQL Query Assistant | Chains, SQL |
+| 08 | AI Resume Analyzer | Structured Output |
+| 09 | AI Research Assistant | Tools, Agents |
+| 10 | Conversational Chatbot | Chat History |
 
-## ⚙️ Installation & Setup
+## 🚀 Getting Started
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/langchain-chatbot.git
-cd langchain-chatbot
+git clone https://github.com/YOUR_USERNAME/langchain-learning.git
+cd langchain-learning
 ```
 
-### 2. Create a virtual environment
+### 2. Create virtual environment
 
 ```bash
 python3 -m venv venv
-```
-
-Activate the environment:
-
-**macOS / Linux**
-```bash
 source venv/bin/activate
-```
-
-**Windows**
-```bash
-venv\Scripts\activate
 ```
 
 ### 3. Install dependencies
@@ -63,84 +51,56 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 4. Configure API Key
+### 4. Configure environment variables
 
-Create a `.env` file in the project root directory.
+Create a `.env` file:
 
 ```env
-OPENAI_API_KEY=your_openai_api_key
+OPENAI_API_KEY=your_api_key_here
 ```
 
-Get your API key from [OpenAI Platform](https://platform.openai.com/api-keys).
+### 5. Run an individual project
 
-### 5. Run the application
+Example:
 
 ```bash
-python main.py
+python 01-simple-chatbot/main.py
 ```
 
-## 💬 Example Usage
+Or:
 
-```text
-You: What is LangChain?
-
-AI: LangChain is a framework that helps developers
-build applications powered by large language models.
-
-You: Explain Python in simple words.
-
-AI: Python is a beginner-friendly programming
-language used for web development, automation,
-data science and AI.
-
-You: exit
+```bash
+python 02-text-summarizer/main.py
 ```
 
-## 🧠 LangChain Concepts Covered
+## 🎯 Learning Goals
 
-| Concept | Description |
-|---|---|
-| ChatOpenAI | Connects to OpenAI language models |
-| ChatPromptTemplate | Creates reusable chat prompts |
-| LCEL | Connects LangChain components using the pipe operator |
-| invoke() | Executes the chain and returns the model response |
-| dotenv | Loads API credentials from environment variables |
+- Understand LangChain fundamentals.
+- Learn prompt engineering.
+- Work with LLMs.
+- Build RAG applications.
+- Understand agents and tools.
+- Develop practical AI engineering skills.
 
-## 🔄 How It Works
+## 📈 Progress
 
-1. User enters a question through the terminal.
-2. LangChain receives the question.
-3. ChatPromptTemplate formats the input.
-4. The prompt is passed to the OpenAI model.
-5. The model generates a response.
-6. The chatbot displays the response.
-
-## 🎯 Learning Objectives
-
-This is my first hands-on project in my LangChain learning journey.
-
-The main objective is to understand:
-- How to connect an LLM using LangChain.
-- How prompt templates work.
-- How to build and execute a simple LCEL chain.
-- How to manage API credentials securely.
-
-## 🔮 Future Improvements
-
-- Add conversation history.
-- Implement streaming responses.
-- Add custom system prompts.
-- Support multiple LLM providers.
-- Build a simple web interface.
+- [x] Project 01 – Simple AI Chatbot
+- [x] Project 02 – AI Text Summarizer
+- [ ] Project 03 – AI Blog Generator
+- [ ] Project 04 – PDF Question Answering
+- [ ] Project 05 – YouTube Summarizer
+- [ ] Project 06 – AI Translator
+- [ ] Project 07 – SQL Query Assistant
+- [ ] Project 08 – AI Resume Analyzer
+- [ ] Project 09 – AI Research Assistant
+- [ ] Project 10 – Conversational Chatbot
 
 ## 👨‍💻 Author
 
-**Your Name**
+Your Name
 
-GitHub: [Your GitHub Profile](https://github.com/Singh2311)
+GitHub: https://github.com/Singh2311
 
 ---
 
-⭐ If you find this project useful, feel free to star the repository!
-
-*Part of my 100 Days of AI learning journey.*
+**Learning by building, one AI project at a time!** 🚀
