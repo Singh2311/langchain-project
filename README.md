@@ -73,6 +73,10 @@ Or:
 python 02-text-summarizer/main.py
 ```
 
+```bash
+python 03-ai-blog-generator/main.py
+```
+
 ## 🎯 Learning Goals
 
 - Understand LangChain fundamentals.
